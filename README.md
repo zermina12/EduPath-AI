@@ -1,7 +1,5 @@
 # EduPath AI - Project Report
 
-**Prepared by:** Zarmina Khalid, AI/ML Intern, Big Binary Tech
-
 ## Overview
 
 EduPath AI is a personalized learning recommendation system built from scratch, starting with data collection and ending with a fully deployed, chat-enabled web application. A user tells the system what they want to learn, and the system recommends real courses, tools, articles, and trends, then uses an LLM to turn those recommendations into an easy-to-follow roadmap.
